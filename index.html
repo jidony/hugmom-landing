@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>허그맘허그인 - 심리 테라피 유튜브 채널</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#fafaf4",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#e1c0ad",
+                      "background": "#fafaf4",
+                      "surface-container": "#eeeee9",
+                      "tertiary-fixed": "#fedcc8",
+                      "surface-variant": "#e3e3de",
+                      "surface-container-highest": "#e3e3de",
+                      "on-tertiary-fixed-variant": "#594233",
+                      "tertiary-container": "#bc9e8c",
+                      "inverse-primary": "#adcadf",
+                      "primary": "#466274",
+                      "surface-bright": "#fafaf4",
+                      "on-error": "#ffffff",
+                      "primary-container": "#8ba8bc",
+                      "primary-fixed": "#c9e7fc",
+                      "on-secondary-container": "#58674a",
+                      "deep-charcoal": "#33332E",
+                      "on-primary-fixed": "#001e2d",
+                      "outline": "#72787c",
+                      "on-secondary-fixed-variant": "#3c4b30",
+                      "on-background": "#1a1c19",
+                      "surface-container-high": "#e8e8e3",
+                      "secondary": "#546346",
+                      "on-surface": "#1a1c19",
+                      "outline-variant": "#c2c7cc",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#dadad5",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#72594a",
+                      "on-primary-fixed-variant": "#2e4a5b",
+                      "secondary-fixed": "#d7e8c4",
+                      "on-primary-container": "#203d4e",
+                      "secondary-fixed-dim": "#bbcca9",
+                      "on-secondary-fixed": "#121f08",
+                      "on-primary": "#ffffff",
+                      "surface-container-low": "#f4f4ef",
+                      "warm-beige": "#F7F5F0",
+                      "on-surface-variant": "#42474c",
+                      "healing-green": "#7D9474",
+                      "on-tertiary-fixed": "#29170b",
+                      "primary-fixed-dim": "#adcadf",
+                      "surface-tint": "#466274",
+                      "secondary-container": "#d4e6c1",
+                      "on-tertiary-container": "#4b3528",
+                      "soft-blush": "#F2E8E4",
+                      "inverse-surface": "#2f312e",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#f1f1ec"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "unit": "8px",
+                      "max-width": "1280px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Be Vietnam Pro"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Be Vietnam Pro"
+                      ],
+                      "body-lg": [
+                              "Be Vietnam Pro"
+                      ]
+              },
+              "fontSize": {
+                      "title-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "42px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "18px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "60px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-shadow-subtle {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+      </style>
+</head>
+<body class="bg-surface font-body-md text-body-md text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md shadow-sm transition-all duration-200">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-max-width mx-auto">
+<div class="flex items-center gap-4">
+<img alt="허그맘허그인 로고" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu1l9AgjQHau-Vx52rzyHuvKr3HfpYsIPQledQ3A--tdGwBxjL3M3otZgGAqEouXYaWrfwaeX8PKjNLMHmfIo3lG0mDVr-fKtXr27r3WoyTTsGG4cxFE01Cz_MBMpwAle4mKpydigcp-moxgBs01qA5pYiUDDw9OaYTCaE7gjCDMSlF-9nNW_m2pSg1yQ5hnlobuQCkIhSqgXYc3QlZV4j70yhiAe2JvT8u5Zr2PxOSnr2eqU4dZYOJTbeTOPYhjgmFaCqWzGQSShW">
+<span class="font-title-md text-title-md font-bold text-primary dark:text-primary-fixed">허그맘허그인</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1 transition-all duration-200 hover:bg-primary-container/10" href="#about">채널 소개</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300 pb-1 hover:bg-primary-container/10" href="#videos">추천 영상</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300 pb-1 hover:bg-primary-container/10" href="#visit">방문하기</a>
+</div>
+<button class="hidden md:flex bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">
+                지금 시청하기
+            </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center justify-center px-margin-mobile md:px-margin-desktop py-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="따뜻한 햇살이 들어오는 아늑한 거실 공간. 베이지 톤의 패브릭 소파와 원목 테이블이 놓여있어 편안하고 따뜻한 분위기를 연출합니다. 마음의 안정을 주는 심리 상담실의 느낌을 주는 부드러운 채광과 식물들이 조화롭게 배치되어 있습니다. 모던 미니멀리즘 스타일의 인테리어." class="w-full h-full object-cover opacity-80" data-alt="A warm, sunlit living room with soft beige fabric sofas and wooden furniture, creating a deeply comforting and inviting atmosphere. The natural light filtering through sheer curtains evokes a sense of peace, typical of a serene psychological counseling space. Subtle green indoor plants add a touch of life to the modern minimalist aesthetic. The overall mood is deeply calming, designed to reduce anxiety and promote emotional safety, utilizing a soft color palette of warm beiges, soft whites, and gentle earth tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTKeSr6AXRnyINpxLM362HmR-SRRAnQ8TvKqIUMWTH9NL9gQ2XVogqeuzBVvzHOaor4jbB__IK2zhLh9ue6rPOft5kSJhVPeklcK4zqkcWGoi-eHceX81XRih0x6peZJIPwqAhYxSRdc0_gvT2Dt58HshK-xKIIy08ozx7Me6eWNxmhjoXlcq5L2LSCcfVw9ZGe8jjeMHc9heWMgclJegjMSdpWKuqU5atXrhYNepOr7nxtCMIaENLVi-pDYnwJ0fFMvLGeVccVUzI">
+<div class="absolute inset-0 bg-gradient-to-b from-surface/30 to-surface/90"></div>
+</div>
+<div class="relative z-10 text-center max-w-3xl mx-auto glass-panel p-8 md:p-12 rounded-2xl shadow-[0_20px_40px_rgba(139,168,188,0.1)]">
+<h1 class="font-display-lg text-display-lg text-deep-charcoal mb-6 text-shadow-subtle">우리의 하루는 허그맘과 함께 더 특별해진다</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">마음의 휴식이 필요한 당신을 위한 심리 테라피 채널</p>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-sm text-label-sm shadow-md hover:shadow-[0_8px_20px_rgba(70,98,116,0.3)] hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 mx-auto">
+<span class="material-symbols-outlined text-lg" data-icon="play_circle">play_circle</span>
+                    지금 시청하기
+                </button>
+</div>
+</section>
+<!-- Intro Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-warm-beige" id="about">
+<div class="max-w-4xl mx-auto text-center">
+<div class="inline-flex items-center justify-center p-4 bg-soft-blush rounded-full mb-8">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="favorite">favorite</span>
+</div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-charcoal mb-6">당신의 마음에 온기를 전합니다</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mb-8">
+                    '허그맘허그인'은 전문가의 따뜻한 조언과 일상 속 위로를 전하는 심리 테라피 채널입니다. 
+                    바쁘고 지친 현대인들에게 잠시 쉬어갈 수 있는 마음의 안식처가 되어드립니다. 
+                    우리의 영상이 당신의 하루에 작은 평화를 가져다주길 바랍니다.
+                </p>
+</div>
+</section>
+<!-- Video Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface" id="videos">
+<div class="max-w-max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-charcoal mb-4">추천 테라피 영상</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">마음의 평화를 찾는 여정을 시작해보세요</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Video Card 1 -->
+<div class="bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(139,168,188,0.08)] group hover:-translate-y-2 transition-transform duration-300 border border-surface-container-high">
+<div class="relative aspect-video overflow-hidden bg-surface-container">
+<img alt="나를 사랑하는 법 영상 썸네일. 평온한 자연 풍경 속에서 명상하는 모습." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A serene landscape showing a person meditating by a calm lake at sunrise. The warm, golden morning light reflects off the water, creating a deeply peaceful and healing atmosphere. The color palette features soft pastel pinks, warm beiges, and muted greens, aligning perfectly with a gentle psychological counseling aesthetic. The composition is balanced and calming, devoid of any harsh shadows or high-contrast vibrations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYl5L38heZUxKH9Lvam74s1-556jCovvwWuiIqLQu4zaLa9VoYleHS0Vd_8anHxAzYXung6LGk4o7kOxmjjwFBI-00n62GMWCKGMlp_Bnnn0CjmbP0cxqwyJrt9aQjBGpUgvDFsdjYbKkLuBalUIgcC6NkiN8Ss44fhd1Q_EpIaHIjlYlUYAaaH0to4fernXYLtY1rxs62QocumOoknL8Hcp4SykKBKnlxJtfIEuVLhhx_JPgEIE6RBzITLxUv6KahvfEVcJD_9_Ye">
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-white text-5xl drop-shadow-md" data-icon="play_circle">play_circle</span>
+</div>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 bg-secondary-container/30 text-secondary text-xs rounded-full font-semibold mb-3">자존감</span>
+<h3 class="font-title-md text-title-md text-deep-charcoal mb-2">나를 사랑하는 법</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-2">스스로를 온전히 받아들이고 사랑하는 과정에 대한 따뜻한 가이드입니다.</p>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(139,168,188,0.08)] group hover:-translate-y-2 transition-transform duration-300 border border-surface-container-high">
+<div class="relative aspect-video overflow-hidden bg-surface-container">
+<img alt="불안한 마음 다스리기 영상 썸네일. 부드러운 햇살이 비추는 찻잔과 책." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up shot of a steaming cup of herbal tea resting on an open book, bathed in soft, warm afternoon sunlight. The scene is set on a light oak wooden table, creating a tactile, comforting, and intimate atmosphere. The visual style is rooted in modern minimalism with warm tones, utilizing a soft focus to blur the background into a gentle, creamy beige. The overall mood conveys safety, relaxation, and emotional grounding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsIWV797pQwdSlP0mfZ2LRWHHg4OCznuLponKsEmiDaj7sNtmNDpa5IHIKntMcXvVBZ7fGrHtZQPeiFwlJv0rxueWIuLgseF9VfMhRFotAt1DNO-QEncmedWIWXKIWurfadtilpcA59VcvuCH1Yv5RCrt0KQ2UnAI0zOfwc0ot-OT4ecZzkm2StB21WLEudKHY7afTrOTIZD68RVPnJJt4AKwWSayks2bQJ63f9Vesu7iThA8RMXyHBFXljo891Iqi5HQbun7R_Gp-">
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-white text-5xl drop-shadow-md" data-icon="play_circle">play_circle</span>
+</div>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 bg-primary-container/20 text-primary text-xs rounded-full font-semibold mb-3">마음챙김</span>
+<h3 class="font-title-md text-title-md text-deep-charcoal mb-2">불안한 마음 다스리기</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-2">일상 속 갑작스럽게 찾아오는 불안감을 부드럽게 가라앉히는 호흡법.</p>
+</div>
+</div>
+<!-- Video Card 3 -->
+<div class="bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(139,168,188,0.08)] group hover:-translate-y-2 transition-transform duration-300 border border-surface-container-high">
+<div class="relative aspect-video overflow-hidden bg-surface-container">
+<img alt="지친 하루의 위로 영상 썸네일. 따뜻한 담요와 촛불이 있는 아늑한 공간." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A comforting evening scene featuring soft, chunky knit blankets and a gently glowing candle on a side table. The lighting is low and warm, creating an intimate, soft-blush atmosphere that feels like a 'digital hug'. The textures are tactile and soothing, emphasizing comfort and emotional rest. The composition avoids stark contrasts, relying on soft shadows and deep charcoal accents to maintain a serene, psychological sanctuary vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Z6TKSsv-QYEi_ayYTkt2aikJnIx8Y7CyNno7zuWUy6vJVA5-xiM-ZCiOuvEWyABgxJL8gCKKMqbTfj9I0KKe07qilCKT_IEDvMJuA6gS7-0byMLe6QBOACccc3Dg25JwXiCT3KcaAFx3rE12jEpR79nqX45_MJ-kYZuFZLVz9lHSo6exCv1j6n1DQnBOfAIlT9iCqyyE4usz0WXI0EsH6ng2e6QJ1_Iylr2mT09qy0L38YpkE9-8HmGE5Pb_F5kl1F9SXj39OwKk">
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-white text-5xl drop-shadow-md" data-icon="play_circle">play_circle</span>
+</div>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 bg-tertiary-container/30 text-tertiary text-xs rounded-full font-semibold mb-3">힐링</span>
+<h3 class="font-title-md text-title-md text-deep-charcoal mb-2">지친 하루의 위로</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-2">하루를 마무리하며 듣기 좋은 따뜻한 위로와 긍정의 메시지들.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Review/Quote Section -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface-container-low relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-30 pointer-events-none" style="background-image: radial-gradient(circle at 20% 50%, rgba(139, 168, 188, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 50%, rgba(242, 232, 228, 0.3) 0%, transparent 50%);"></div>
+<div class="max-w-3xl mx-auto text-center relative z-10">
+<span class="material-symbols-outlined text-primary/40 text-6xl mb-6 block" data-icon="format_quote">format_quote</span>
+<p class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-deep-charcoal leading-relaxed mb-8 italic">
+                    "허그맘의 영상을 보며 매일 조금씩 마음의 평화를 되찾고 있어요."
+                </p>
+<div class="flex items-center justify-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="person">person</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">구독자 리뷰</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-highest w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto gap-gutter">
+<div class="flex items-center gap-4 mb-6 md:mb-0">
+<img alt="허그맘허그인 로고" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu1l9AgjQHau-Vx52rzyHuvKr3HfpYsIPQledQ3A--tdGwBxjL3M3otZgGAqEouXYaWrfwaeX8PKjNLMHmfIo3lG0mDVr-fKtXr27r3WoyTTsGG4cxFE01Cz_MBMpwAle4mKpydigcp-moxgBs01qA5pYiUDDw9OaYTCaE7gjCDMSlF-9nNW_m2pSg1yQ5hnlobuQCkIhSqgXYc3QlZV4j70yhiAe2JvT8u5Zr2PxOSnr2eqU4dZYOJTbeTOPYhjgmFaCqWzGQSShW">
+<span class="font-title-md text-title-md font-bold text-primary dark:text-primary-fixed">허그맘허그인</span>
+</div>
+<div class="flex gap-6 mb-6 md:mb-0">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100" href="#">YouTube Subscribe</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-body-md text-body-md opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant text-sm">
+                © 2024 허그맘허그인. All rights reserved.
+            </p>
+</div>
+</footer>
+
+
+</body></html>
